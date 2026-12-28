@@ -59,7 +59,7 @@ const Home = () => {
 
   return (
     <main>
-      <Head title="OctoProfile" />
+      <Head title="Thorp GitHub Intelligence" />
 
       <StyledContainer>
         <form
@@ -71,8 +71,13 @@ const Home = () => {
             });
           }}>
           <Octicon icon={MarkGithub} size="large" />
-          <label htmlFor="username">Find Your OctoProfile</label>
-          <input name="username" type="text" onChange={handleChange} />
+          <label htmlFor="username">Thorp GitHub Intelligence</label>
+          <input
+            name="username"
+            type="text"
+            placeholder="Enter GitHub username"
+            onChange={handleChange}
+          />
         </form>
       </StyledContainer>
     </main>

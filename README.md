@@ -1,41 +1,48 @@
-# OctoProfile
+# Thorp GitHub Intelligence
 
-A nicer look at your GitHub Profile! With charts!
+> Explore GitHub profiles, top repositories, and language breakdowns with interactive charts.
 
-![demo](https://raw.githubusercontent.com/bchiang7/octoprofile/master/static/og.png)
+Customized and maintained by **scondlythorp** based on [OctoProfile](https://github.com/bchiang7/octoprofile) by Brittany Chiang (ISC License).
 
-Built with:
+## Attribution & Modifications
 
-- [Next.js](https://nextjs.org/)
+- **Original project:** [`bchiang7/octoprofile`](https://github.com/bchiang7/octoprofile) (author: Brittany Chiang, ISC License)
+- **Customizations in this repository:**
+  - Rebranded page title, heading, input prompt, and metadata to **Thorp GitHub Intelligence**.
+  - Updated GitHub corner link to point to `scondlythorp/thorp-github-intelligence`.
+  - Removed original deployment domain and social handle metadata.
+
+## Tech Stack
+
+- [Next.js](https://nextjs.org/) (v9) & React 16
 - [GitHub Polyglot](https://github.com/IonicaBizau/node-gh-polyglot)
 - [Chart.js](https://www.chartjs.org/)
 - [React Flip Move](https://github.com/joshwcomeau/react-flip-move)
 - [Styled Components](https://www.styled-components.com/)
 
-## Getting Started
+## Local Setup
 
-1. Install dependencies
-
-   ```bash
-   yarn
-   ```
-
-2. Fire up the server and watch files
+1. Install dependencies:
 
    ```bash
-   yarn dev
+   npm install --legacy-peer-deps
    ```
 
-## Deployment
-
-1. Install the Now CLI
+2. Run the development server (on Node.js 17+, webpack 4 requires `--openssl-legacy-provider`):
 
    ```bash
-   yarn add now
+   NODE_OPTIONS=--openssl-legacy-provider npm run dev
    ```
 
-2. Deploy!
+   On Windows PowerShell:
 
-   ```bash
-   now
+   ```powershell
+   $env:NODE_OPTIONS="--openssl-legacy-provider"; npm run dev
    ```
+
+3. Open `http://localhost:3000` in your browser and enter any public GitHub username.
+
+## Notes
+
+- Uses the public GitHub REST API, which is rate-limited to 60 unauthenticated requests per hour per IP.
+- No API keys or `.env` file are required to explore public profiles.

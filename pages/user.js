@@ -86,7 +86,11 @@ const User = props => {
         <Error error={error} />
       ) : (
         <>
-          <Head title={`${username ? `OctoProfile | ${username}` : 'OctoProfile'}`} />
+          <Head
+            title={`${
+              username ? `Thorp GitHub Intelligence | ${username}` : 'Thorp GitHub Intelligence'
+            }`}
+          />
 
           <Corner />
 
